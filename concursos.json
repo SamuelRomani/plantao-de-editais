@@ -1,5 +1,5 @@
 {
- "atualizado": "28/11/2026 12:27",
+ "atualizado": "29/11/2026 04:19",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -152,7 +152,7 @@
    "vagas": "5 vagas até R$ 12.154,19",
    "cargos": "Enfermeiro, Analista de Sistemas Júnior, Médico",
    "escolaridade": "Superior",
-   "inscricoes": "29/11 a 08/12/2026",
+   "inscricoes": "08/12/2026",
    "fim": "2026-12-08",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-cargos-de-nivel-superior-com-ganhos-de-12-1-mil",
@@ -951,18 +951,6 @@
    "desde": "2026-11-14"
   },
   {
-   "orgao": "Prefeitura de Nova Trento",
-   "uf": "SC",
-   "vagas": "Cadastro de reserva até R$ 14.189,97",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "28/11/2026",
-   "fim": "2026-11-28",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas",
-   "desde": "2026-11-25"
-  },
-  {
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "uf": "DF",
    "vagas": "6 vagas até R$ 18.950,52",
@@ -1249,6 +1237,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos",
    "desde": "2026-11-05"
+  },
+  {
+   "orgao": "Secretaria Municipal de Saúde de Goiana",
+   "uf": "PE",
+   "vagas": "209 vagas + 245 CR até R$ 4.750,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "23/12/2026",
+   "fim": "2026-12-23",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-goiana-pe-abre-selecao-com-454-vagas-e-salarios-de-ate-4750",
+   "desde": "2026-11-29"
   },
   {
    "orgao": "Prefeitura de Custódia",
