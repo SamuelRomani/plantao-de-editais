@@ -1,5 +1,5 @@
 {
- "atualizado": "01/12/2026 12:59",
+ "atualizado": "02/12/2026 12:05",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -25,6 +25,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692",
    "desde": "2026-11-26"
+  },
+  {
+   "orgao": "Prefeitura de Alumínio",
+   "uf": "SP",
+   "vagas": "Vagas até R$ 7.285,25",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "05/01/2027",
+   "fim": "2027-01-05",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
+   "desde": "2026-12-02"
   },
   {
    "orgao": "HFASP - Hospital de Força Aérea de São Paulo",
@@ -219,6 +231,18 @@
    "desde": "2026-11-14"
   },
   {
+   "orgao": "Prefeitura de Cláudio",
+   "uf": "MG",
+   "vagas": "99 vagas até R$ 20.743,06",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "01/02 a 02/03/2027",
+   "fim": "2027-03-02",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil",
+   "desde": "2026-12-02"
+  },
+  {
    "orgao": "Prefeitura de Água Boa",
    "uf": "MG",
    "vagas": "91 vagas até R$ 13.945,21",
@@ -404,7 +428,7 @@
    "vagas": "Vagas até R$ 16.173,21",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02 a 03/12/2026",
+   "inscricoes": "03/12/2026",
    "fim": "2026-12-03",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itueta-mg-abre-processo-seletivo-para-cadastro-reserva-na-saude",
@@ -572,7 +596,7 @@
    "vagas": "45 vagas até R$ 12.066,62",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "02 a 22/12/2026",
+   "inscricoes": "22/12/2026",
    "fim": "2026-12-22",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pareci-novo-rs-abre-concurso-com-45-vagas-e-salarios-de-ate-12066",
@@ -589,6 +613,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-concurso-publico-para-cargos-de-niveis-medio-e-superior",
    "desde": "2026-11-26"
+  },
+  {
+   "orgao": "Prefeitura de Campinas do Sul",
+   "uf": "RS",
+   "vagas": "44 vagas até R$ 5.608,70",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "14/12/2026",
+   "fim": "2026-12-14",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campinas-do-sul-rs-abre-concurso-com-44-vagas-e-cadastro-reserva",
+   "desde": "2026-12-02"
   },
   {
    "orgao": "Prefeitura de Antônio Prado",
@@ -709,6 +745,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-chapadao-do-lageado-sc-abre-processo-seletivo-com-salarios-de-ate-21291",
    "desde": "2026-11-20"
+  },
+  {
+   "orgao": "Prefeitura de Passos Maia",
+   "uf": "SC",
+   "vagas": "Cadastro de reserva até R$ 20.520,18",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "21/12/2026",
+   "fim": "2026-12-21",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passos-maia-sc-abre-processo-seletivo-com-salarios-de-ate-20520",
+   "desde": "2026-12-02"
   },
   {
    "orgao": "Prefeitura do Município de Curitibanos",
@@ -980,11 +1028,23 @@
    "vagas": "266 vagas até R$ 11.979,03",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02/12/2026 a 04/01/2027",
+   "inscricoes": "04/01/2027",
    "fim": "2027-01-04",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979",
    "desde": "2026-10-24"
+  },
+  {
+   "orgao": "SMS - Secretaria Municipal de Saúde de Cuiabá",
+   "uf": "MT",
+   "vagas": "Vagas até R$ 10.980,96",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "inscricoes": "07 a 17/12/2026",
+   "fim": "2026-12-17",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/sms-cuiaba-mt-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-com-salarios-de-ate-10-9-mil",
+   "desde": "2026-12-02"
   },
   {
    "orgao": "Prefeitura de Itaúba",
@@ -1011,30 +1071,6 @@
    "desde": "2026-11-12"
   },
   {
-   "orgao": "Prefeitura de Tabaporã",
-   "uf": "MT",
-   "vagas": "165 vagas até R$ 9.677,25",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "01/12/2026",
-   "fim": "2026-12-01",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tabapora-mt-abre-selecao-com-salarios-de-ate-9677",
-   "desde": "2026-11-18"
-  },
-  {
-   "orgao": "Prefeitura de Comodoro",
-   "uf": "MT",
-   "vagas": "31 vagas até R$ 7.929,74",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "01/12/2026",
-   "fim": "2026-12-01",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-comodoro-mt-abre-selecao-para-formacao-de-cadastro-de-reserva-na-saude",
-   "desde": "2026-11-14"
-  },
-  {
    "orgao": "Prefeitura de Pedra Branca do Amapari",
    "uf": "AP",
    "vagas": "171 vagas até R$ 6.000,00",
@@ -1052,7 +1088,7 @@
    "vagas": "77 vagas até R$ 1.632,12",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02 a 03/12/2026",
+   "inscricoes": "03/12/2026",
    "fim": "2026-12-03",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-breves-pa-abre-processo-seletivo-com-77-vagas-para-a-secretaria-de-saude",
@@ -1107,6 +1143,18 @@
    "desde": "2026-12-01"
   },
   {
+   "orgao": "Prefeitura de Martinópole",
+   "uf": "CE",
+   "vagas": "49 vagas até R$ 15.000,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "14/12/2026",
+   "fim": "2026-12-14",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-martinopole-ce-abre-selecao-com-49-vagas-e-salarios-de-ate-15000",
+   "desde": "2026-12-02"
+  },
+  {
    "orgao": "Prefeitura de Juazeiro do Norte",
    "uf": "CE",
    "vagas": "672 vagas até R$ 12.000,00",
@@ -1153,18 +1201,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas",
    "desde": "2026-11-17"
-  },
-  {
-   "orgao": "Prefeitura de Ribeirãozinho do Maranhão",
-   "uf": "MA",
-   "vagas": "211 vagas até R$ 6.500,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "01/12/2026",
-   "fim": "2026-12-01",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ribeiraozinho-do-maranhao-ma-publica-editais-de-concurso-e-processo-seletivo",
-   "desde": "2026-10-22"
   },
   {
    "orgao": "Prefeitura de Baía da Traição",
