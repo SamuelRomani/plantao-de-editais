@@ -1,5 +1,5 @@
 {
- "atualizado": "02/12/2026 12:05",
+ "atualizado": "03/12/2026 14:15",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -27,6 +27,30 @@
    "desde": "2026-11-26"
   },
   {
+   "orgao": "Prefeitura de Duartina",
+   "uf": "SP",
+   "vagas": "55 vagas até R$ 12.865,41",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "08/01/2027",
+   "fim": "2027-01-08",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-duartina-sp-abre-3-concursos-com-55-vagas-e-salarios-de-ate-12865",
+   "desde": "2026-12-03"
+  },
+  {
+   "orgao": "Prefeitura de Mesópolis",
+   "uf": "SP",
+   "vagas": "52 vagas até R$ 5.167,48",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "inscricoes": "08/01/2027",
+   "fim": "2027-01-08",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mesopolis-sp-abre-concurso-publico-com-52-vagas-e-salarios-de-ate-5167",
+   "desde": "2026-12-03"
+  },
+  {
    "orgao": "Prefeitura de Alumínio",
    "uf": "SP",
    "vagas": "Vagas até R$ 7.285,25",
@@ -37,6 +61,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
    "desde": "2026-12-02"
+  },
+  {
+   "orgao": "Prefeitura de Taiúva",
+   "uf": "SP",
+   "vagas": "30 vagas até R$ 9.906,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "04/01/2027",
+   "fim": "2027-01-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906",
+   "desde": "2026-12-03"
   },
   {
    "orgao": "HFASP - Hospital de Força Aérea de São Paulo",
@@ -423,6 +459,18 @@
    "desde": "2026-11-06"
   },
   {
+   "orgao": "Prefeitura de Vazante",
+   "uf": "MG",
+   "vagas": "813 vagas até R$ 3.056,42",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "04/12/2026",
+   "fim": "2026-12-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vazante-mg-abre-processo-seletivo-para-formacao-de-cadastro-reserva-e-centenas-de-vagas-temporarias",
+   "desde": "2026-12-03"
+  },
+  {
    "orgao": "Prefeitura de Itueta",
    "uf": "MG",
    "vagas": "Vagas até R$ 16.173,21",
@@ -433,42 +481,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itueta-mg-abre-processo-seletivo-para-cadastro-reserva-na-saude",
    "desde": "2026-12-01"
-  },
-  {
-   "orgao": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
-   "uf": "MG",
-   "vagas": "14 vagas até R$ 7.040,85",
-   "cargos": "Enfermeiro, Médico",
-   "escolaridade": "Superior",
-   "inscricoes": "02/12/2026",
-   "fim": "2026-12-02",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/fhemig-mg-abre-processos-seletivos-para-14-vagas-e-cadastro-reserva-em-belo-horizonte",
-   "desde": "2026-11-25"
-  },
-  {
-   "orgao": "SEMSA - Secretaria Municipal de Saúde de Nova Lima",
-   "uf": "MG",
-   "vagas": "24 vagas até R$ 8.106,76",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "02/12/2026",
-   "fim": "2026-12-02",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-lima-mg-abre-processo-seletivo-com-salarios-de-ate-8106",
-   "desde": "2026-11-18"
-  },
-  {
-   "orgao": "Prefeitura de Antônio Prado de Minas",
-   "uf": "MG",
-   "vagas": "33 vagas até R$ 3.576,46",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02/12/2026",
-   "fim": "2026-12-02",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-prado-de-minas-mg-abre-concurso-publico-para-diversos-cargos",
-   "desde": "2026-10-22"
   },
   {
    "orgao": "Prefeitura de Anchieta",
@@ -500,22 +512,10 @@
    "vagas": "94 vagas até R$ 3.694,57",
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "03 a 04/12/2026",
+   "inscricoes": "04/12/2026",
    "fim": "2026-12-04",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarapari-es-abre-processo-seletivo-com-94-vagas-na-saude",
-   "desde": "2026-12-01"
-  },
-  {
-   "orgao": "FMS - Fundo Municipal de Saúde de Rio Bananal",
-   "uf": "ES",
-   "vagas": "Vagas até R$ 17.730,71",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02/12/2026",
-   "fim": "2026-12-02",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/fundo-municipal-de-saude-de-rio-bananal-es-abre-selecao-para-diversos-cargos-com-salarios-de-ate-17730",
    "desde": "2026-12-01"
   },
   {
@@ -651,6 +651,18 @@
    "desde": "2026-11-06"
   },
   {
+   "orgao": "Prefeitura de Santa Cruz do Sul",
+   "uf": "RS",
+   "vagas": "Vagas até R$ 10.648,71",
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "inscricoes": "03/12/2026",
+   "fim": "2026-12-03",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-do-sul-rs-abre-selecao-para-enfermeiros-com-remuneracao-de-10648",
+   "desde": "2026-12-03"
+  },
+  {
    "orgao": "Prefeitura de Chapecó",
    "uf": "SC",
    "vagas": "91 vagas até R$ 25.599,11",
@@ -675,6 +687,18 @@
    "desde": "2026-11-19"
   },
   {
+   "orgao": "Prefeitura de Belmonte",
+   "uf": "SC",
+   "vagas": "3 vagas até R$ 5.937,60",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "04/01/2027",
+   "fim": "2027-01-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-belmonte-sc-abre-concurso-e-processo-seletivo-com-salarios-de-ate-5937",
+   "desde": "2026-12-03"
+  },
+  {
    "orgao": "Prefeitura de Ponte Serrada",
    "uf": "SC",
    "vagas": "Vagas até R$ 20.142,18",
@@ -697,6 +721,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-sc-abre-concurso-com-70-vagas-e-salarios-de-ate-24-mil",
    "desde": "2026-11-28"
+  },
+  {
+   "orgao": "SEMSA - Secretaria Municipal de Saúde",
+   "uf": "SC",
+   "vagas": "3 vagas até R$ 22.843,97",
+   "cargos": "Técnico de Enfermagem, Enfermeiro, Médico",
+   "escolaridade": "Técnico / Superior",
+   "inscricoes": "18 a 27/12/2026",
+   "fim": "2026-12-27",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-vagas-para-niveis-tecnico-e-superior-na-saude",
+   "desde": "2026-12-03"
   },
   {
    "orgao": "Pedras Grandes (FUMPEG e SAMAE)",
@@ -915,30 +951,6 @@
    "desde": "2026-11-04"
   },
   {
-   "orgao": "Prefeitura de Fraiburgo",
-   "uf": "SC",
-   "vagas": "Cadastro de reserva até R$ 25.103,42",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02/12/2026",
-   "fim": "2026-12-02",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-fraiburgo-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-   "desde": "2026-11-04"
-  },
-  {
-   "orgao": "Prefeitura de Guarujá do Sul",
-   "uf": "SC",
-   "vagas": "5 vagas até R$ 30.761,75",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02/12/2026",
-   "fim": "2026-12-02",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaruja-do-sul-sc-abre-concurso-e-selecoes-com-salarios-de-ate-30-7-mil",
-   "desde": "2026-11-04"
-  },
-  {
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "uf": "DF",
    "vagas": "6 vagas até R$ 18.950,52",
@@ -1117,18 +1129,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-salarios-de-ate-10-mil",
    "desde": "2026-11-24"
-  },
-  {
-   "orgao": "Prefeitura de Riachão das Neves",
-   "uf": "BA",
-   "vagas": "117 vagas até R$ 5.789,60",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "02/12/2026",
-   "fim": "2026-12-02",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-117-vagas-na-area-da-saude",
-   "desde": "2026-12-01"
   },
   {
    "orgao": "Prefeitura de Santana do Acaraú",
