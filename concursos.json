@@ -1,5 +1,5 @@
 {
- "atualizado": "06/12/2026 08:47",
+ "atualizado": "07/12/2026 10:13",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -219,18 +219,6 @@
    "desde": "2026-11-26"
   },
   {
-   "orgao": "Prefeitura de Altair",
-   "uf": "SP",
-   "vagas": "41 vagas até R$ 11.000,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06/12/2026",
-   "fim": "2026-12-06",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-altair-sp-abre-tres-editais-com-41-vagas-e-cadastro-reserva",
-   "desde": "2026-11-24"
-  },
-  {
    "orgao": "Prefeitura de Italva",
    "uf": "RJ",
    "vagas": "137 vagas até R$ 12.132,37",
@@ -435,30 +423,6 @@
    "desde": "2026-10-24"
   },
   {
-   "orgao": "Prefeitura de Delfim Moreira",
-   "uf": "MG",
-   "vagas": "1 vaga até R$ 3.769,07",
-   "cargos": "Enfermeiro",
-   "escolaridade": "Superior",
-   "inscricoes": "06/12/2026",
-   "fim": "2026-12-06",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-delfim-moreira-mg-abre-selecao-para-enfermeiro-com-salario-de-3769",
-   "desde": "2026-12-01"
-  },
-  {
-   "orgao": "Prefeitura de Inhapim",
-   "uf": "MG",
-   "vagas": "301 vagas até R$ 11.232,59",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06/12/2026",
-   "fim": "2026-12-06",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-inhapim-mg-abre-concurso-publico-com-salarios-de-ate-11232",
-   "desde": "2026-11-06"
-  },
-  {
    "orgao": "Prefeitura de Santa Teresa",
    "uf": "ES",
    "vagas": "356 vagas até R$ 7.280,00",
@@ -512,7 +476,7 @@
    "vagas": "69 vagas até R$ 11.829,35",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "07 a 11/12/2026",
+   "inscricoes": "11/12/2026",
    "fim": "2026-12-11",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-doutor-ulysses-pr-abre-processo-seletivo-com-69-vagas-e-salarios-de-ate-11829",
@@ -608,7 +572,7 @@
    "vagas": "Vagas até R$ 5.138,36",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "07 a 10/12/2026",
+   "inscricoes": "10/12/2026",
    "fim": "2026-12-10",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-do-chui-rs-abre-selecao-para-diversos-cargos-e-formacao-de-cadastro-reserva",
@@ -632,7 +596,7 @@
    "vagas": "91 vagas até R$ 25.599,11",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "07/12/2026 a 07/01/2027",
+   "inscricoes": "07/01/2027",
    "fim": "2027-01-07",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/municipio-de-chapeco-sc-abre-concurso-com-91-vagas-e-salarios-de-ate-25599",
@@ -819,30 +783,6 @@
    "desde": "2026-11-26"
   },
   {
-   "orgao": "Prefeitura de Arroio Trinta",
-   "uf": "SC",
-   "vagas": "2 vagas até R$ 7.221,38",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "06/12/2026",
-   "fim": "2026-12-06",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-trinta-sc-abre-processos-seletivos-com-salarios-de-ate-7221",
-   "desde": "2026-11-24"
-  },
-  {
-   "orgao": "Prefeitura de Araranguá",
-   "uf": "SC",
-   "vagas": "Vagas até R$ 11.219,13",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06/12/2026",
-   "fim": "2026-12-06",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ararangua-sc-abre-processos-seletivos-para-diferentes-areas",
-   "desde": "2026-11-17"
-  },
-  {
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "uf": "DF",
    "vagas": "6 vagas até R$ 18.950,52",
@@ -872,7 +812,7 @@
    "vagas": "86 vagas até R$ 10.500,00",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "07/12/2026 a 07/01/2027",
+   "inscricoes": "07/01/2027",
    "fim": "2027-01-07",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios-de-ate-10500",
@@ -956,7 +896,7 @@
    "vagas": "Vagas até R$ 10.980,96",
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Superior",
-   "inscricoes": "07 a 17/12/2026",
+   "inscricoes": "17/12/2026",
    "fim": "2026-12-17",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/sms-cuiaba-mt-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-com-salarios-de-ate-10-9-mil",
@@ -1189,18 +1129,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-custodia-pe-abre-concurso-publico-com-diversas-vagas",
    "desde": "2026-11-18"
-  },
-  {
-   "orgao": "Prefeitura de Araripina",
-   "uf": "PE",
-   "vagas": "1099 vagas até R$ 16.100,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06/12/2026",
-   "fim": "2026-12-06",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos",
-   "desde": "2026-11-22"
   },
   {
    "orgao": "Prefeitura de Monsenhor Gil",
