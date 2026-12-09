@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 00:45",
+ "atualizado": "09/12/2026 17:48",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -51,6 +51,18 @@
    "desde": "2026-12-03"
   },
   {
+   "orgao": "Prefeitura de Itapira",
+   "uf": "SP",
+   "vagas": "Vagas até R$ 10.423,92",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "07/01/2027",
+   "fim": "2027-01-07",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapira-sp-abre-concurso-para-cadastro-reserva-com-salarios-de-ate-10423",
+   "desde": "2026-12-09"
+  },
+  {
    "orgao": "Prefeitura de Alumínio",
    "uf": "SP",
    "vagas": "Vagas até R$ 7.285,25",
@@ -61,6 +73,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
    "desde": "2026-12-02"
+  },
+  {
+   "orgao": "Prefeitura de Divinolândia",
+   "uf": "SP",
+   "vagas": "Vagas até R$ 7.261,87",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "04/01/2027",
+   "fim": "2027-01-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-lanca-selecao-para-formacao-de-cadastro-reserva-com-ganhos-de-ate-7261",
+   "desde": "2026-12-09"
   },
   {
    "orgao": "Prefeitura de Taiúva",
@@ -459,6 +483,18 @@
    "desde": "2026-11-19"
   },
   {
+   "orgao": "Prefeitura de Nova Esperança",
+   "uf": "PR",
+   "vagas": "1 vaga até R$ 3.949,59",
+   "cargos": "Enfermeiro, Técnico de enfermagem",
+   "escolaridade": "Técnico / Superior",
+   "inscricoes": "11/12/2026",
+   "fim": "2026-12-11",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-esperanca-pr-abre-selecao-para-tecnicos-e-enfermeiros",
+   "desde": "2026-12-09"
+  },
+  {
    "orgao": "Prefeitura de Doutor Ulysses",
    "uf": "PR",
    "vagas": "69 vagas até R$ 11.829,35",
@@ -481,6 +517,42 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguari-pr-abre-selecao-para-enfermeiro-com-salario-de-4919",
    "desde": "2026-11-26"
+  },
+  {
+   "orgao": "FURG - Universidade Federal do Rio Grande",
+   "uf": "RS",
+   "vagas": "5 vagas até R$ 5.215,39",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Técnico / Superior",
+   "inscricoes": "14/12/2026 a 04/01/2027",
+   "fim": "2027-01-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-publico-para-cargos-de-niveis-tecnico-e-superior-em-rio-grande",
+   "desde": "2026-12-09"
+  },
+  {
+   "orgao": "FURG - Universidade Federal do Rio Grande",
+   "uf": "RS",
+   "vagas": "5 vagas até R$ 5.215,39",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "14/12/2026 a 04/01/2027",
+   "fim": "2027-01-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao",
+   "desde": "2026-12-09"
+  },
+  {
+   "orgao": "Prefeitura de Vitória das Missões",
+   "uf": "RS",
+   "vagas": "24 vagas até R$ 7.214,04",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "15 a 30/12/2026",
+   "fim": "2026-12-30",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-das-missoes-rs-abre-concurso-com-24-vagas-e-salarios-de-ate-7214",
+   "desde": "2026-12-09"
   },
   {
    "orgao": "FMS-SL - Fundação Municipal de Saúde de São Leopoldo",
@@ -817,6 +889,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario",
    "desde": "2026-12-04"
+  },
+  {
+   "orgao": "Prefeitura de Tacuru",
+   "uf": "MS",
+   "vagas": "154 vagas até R$ 3.900,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "17/12/2026",
+   "fim": "2026-12-17",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
+   "desde": "2026-12-09"
   },
   {
    "orgao": "Prefeitura de Guiratinga",
