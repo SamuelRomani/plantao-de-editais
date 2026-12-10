@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 17:48",
+ "atualizado": "10/12/2026 06:31",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -83,8 +83,8 @@
    "inscricoes": "04/01/2027",
    "fim": "2027-01-04",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-lanca-selecao-para-formacao-de-cadastro-reserva-com-ganhos-de-ate-7261",
-   "desde": "2026-12-09"
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
+   "desde": "2026-12-05"
   },
   {
    "orgao": "Prefeitura de Taiúva",
@@ -123,18 +123,6 @@
    "desde": "2026-11-28"
   },
   {
-   "orgao": "Prefeitura de Divinolândia",
-   "uf": "SP",
-   "vagas": "Vagas até R$ 7.261,87",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "30/12/2026",
-   "fim": "2026-12-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
-   "desde": "2026-12-05"
-  },
-  {
    "orgao": "Prefeitura de Pilar do Sul",
    "uf": "SP",
    "vagas": "5 vagas até R$ 6.593,75",
@@ -145,6 +133,30 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pilar-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-6593",
    "desde": "2026-11-18"
+  },
+  {
+   "orgao": "Prefeitura de Flórida Paulista",
+   "uf": "SP",
+   "vagas": "Cadastro reserva até R$ 3.520,86",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "inscricoes": "27/12/2026",
+   "fim": "2026-12-27",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
+   "desde": "2026-12-10"
+  },
+  {
+   "orgao": "Prefeitura de Flórida Paulista",
+   "uf": "SP",
+   "vagas": "5 vagas até R$ 3.802,53",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "inscricoes": "27/12/2026",
+   "fim": "2026-12-27",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-concurso-com-salarios-de-ate-3802",
+   "desde": "2026-12-10"
   },
   {
    "orgao": "Prefeitura de Ribeirão Corrente",
@@ -243,6 +255,18 @@
    "desde": "2026-12-05"
   },
   {
+   "orgao": "Prefeitura de Extrema",
+   "uf": "MG",
+   "vagas": "474 vagas até R$ 32.414,75",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "10/02 a 11/03/2027",
+   "fim": "2027-03-11",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-extrema-mg-abre-concurso-publico-com-474-vagas-e-salarios-de-ate-32-mil",
+   "desde": "2026-12-10"
+  },
+  {
    "orgao": "Prefeitura de Passa-Quatro",
    "uf": "MG",
    "vagas": "101 vagas até R$ 16.524,85",
@@ -305,14 +329,14 @@
   {
    "orgao": "Prefeitura de Santa Rita de Jacutinga",
    "uf": "MG",
-   "vagas": "73 vagas até R$ 10.207,61",
+   "vagas": "71 vagas até R$ 10.207,61",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "22/12/2026 a 20/01/2027",
    "fim": "2027-01-20",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-rita-de-jacutinga-mg-abre-concurso-publico-com-salarios-de-ate-10207",
-   "desde": "2026-10-23"
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-rita-de-jacutinga-mg-abre-concurso-publico-com-71-vagas-e-salarios-de-ate-10207",
+   "desde": "2026-12-10"
   },
   {
    "orgao": "Prefeitura de Paraguaçu",
@@ -380,7 +404,7 @@
    "vagas": "88 vagas até R$ 10.000,00",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "10/12/2026 a 06/01/2027",
+   "inscricoes": "06/01/2027",
    "fim": "2027-01-06",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas",
@@ -411,6 +435,18 @@
    "desde": "2026-10-22"
   },
   {
+   "orgao": "Prefeitura de São Tomás de Aquino",
+   "uf": "MG",
+   "vagas": "19 vagas até R$ 4.978,60",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "Prorrogado até 21/12/2026",
+   "fim": "2026-12-21",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-tomas-de-aquino-mg-abre-processo-seletivo-com-19-vagas-temporarias",
+   "desde": "2026-12-10"
+  },
+  {
    "orgao": "Prefeitura de Alvinópolis",
    "uf": "MG",
    "vagas": "172 vagas até R$ 17.954,23",
@@ -435,18 +471,6 @@
    "desde": "2026-12-08"
   },
   {
-   "orgao": "Prefeitura de São Tomás de Aquino",
-   "uf": "MG",
-   "vagas": "19 vagas até R$ 4.978,60",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "11/12/2026",
-   "fim": "2026-12-11",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-tomas-de-aquino-mg-abre-processo-seletivo-com-salarios-de-ate-4978",
-   "desde": "2026-10-24"
-  },
-  {
    "orgao": "Prefeitura de Santa Teresa",
    "uf": "ES",
    "vagas": "356 vagas até R$ 7.280,00",
@@ -457,6 +481,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
    "desde": "2026-12-04"
+  },
+  {
+   "orgao": "Prefeitura de Muqui",
+   "uf": "ES",
+   "vagas": "157 vagas até R$ 4.554,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "Reaberto até 21/12/2026",
+   "fim": "2026-12-21",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-muqui-es-retoma-concurso-publico-para-cargos-de-todos-os-niveis",
+   "desde": "2026-12-10"
   },
   {
    "orgao": "Prefeitura de Anchieta",
@@ -507,16 +543,16 @@
    "desde": "2026-12-04"
   },
   {
-   "orgao": "Prefeitura de Mandaguari",
-   "uf": "PR",
-   "vagas": "1 vaga até R$ 4.919,11",
-   "cargos": "Enfermeiro",
-   "escolaridade": "Superior",
-   "inscricoes": "09/12/2026",
-   "fim": "2026-12-09",
+   "orgao": "Prefeitura de Santana da Boa Vista",
+   "uf": "RS",
+   "vagas": "25 vagas até R$ 15.442,63",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "10/01/2027",
+   "fim": "2027-01-10",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguari-pr-abre-selecao-para-enfermeiro-com-salario-de-4919",
-   "desde": "2026-11-26"
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442",
+   "desde": "2026-12-10"
   },
   {
    "orgao": "FURG - Universidade Federal do Rio Grande",
@@ -625,18 +661,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-do-chui-rs-abre-selecao-para-diversos-cargos-e-formacao-de-cadastro-reserva",
    "desde": "2026-12-05"
-  },
-  {
-   "orgao": "Prefeitura de Antônio Prado",
-   "uf": "RS",
-   "vagas": "21 vagas até R$ 10.352,30",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "09/12/2026",
-   "fim": "2026-12-09",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-prado-rs-abre-concurso-publico-com-salarios-de-ate-10352",
-   "desde": "2026-11-10"
   },
   {
    "orgao": "Prefeitura de Chapecó",
@@ -819,6 +843,18 @@
    "desde": "2026-12-02"
   },
   {
+   "orgao": "Prefeitura de Marema",
+   "uf": "SC",
+   "vagas": "4 vagas até R$ 8.474,20",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "inscricoes": "18/12/2026",
+   "fim": "2026-12-18",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marema-sc-abre-processo-seletivo-com-salarios-de-ate-8474",
+   "desde": "2026-12-10"
+  },
+  {
    "orgao": "Prefeitura do Município de Curitibanos",
    "uf": "SC",
    "vagas": "14 vagas até R$ 13.096,78",
@@ -908,7 +944,7 @@
    "vagas": "45 vagas até R$ 9.578,01",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "10/12/2026 a 20/01/2027",
+   "inscricoes": "20/01/2027",
    "fim": "2027-01-20",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
@@ -917,14 +953,14 @@
   {
    "orgao": "Prefeitura de Rio Branco e Câmara de Rio Branco",
    "uf": "MT",
-   "vagas": "58 vagas até R$ 6.206,13",
+   "vagas": "57 vagas até R$ 6.206,13",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "07/01/2027",
-   "fim": "2027-01-07",
+   "inscricoes": "Prorrogado de 16/12/2026 a 20/01/2027",
+   "fim": "2027-01-20",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-abrem-concurso-com-58-vagas-e-cadastro-reserva",
-   "desde": "2026-11-26"
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-abrem-concurso-com-57-vagas-e-cadastro-reserva",
+   "desde": "2026-12-10"
   },
   {
    "orgao": "Prefeitura de Novo São Joaquim",
@@ -999,6 +1035,18 @@
    "desde": "2026-11-10"
   },
   {
+   "orgao": "IPAM - Instituto de Previdência e Assistência dos Servidores do Município de Porto Velho",
+   "uf": "RO",
+   "vagas": "71 vagas até R$ 5.000,00",
+   "cargos": "Técnico Autárquico, Analista Autárquico",
+   "escolaridade": "Médio / Superior",
+   "inscricoes": "Prorrogado até 16/12/2026",
+   "fim": "2026-12-16",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/ipam-de-porto-velho-ro-anuncia-concurso-publico-com-71-vagas-para-diversas-areas",
+   "desde": "2026-12-10"
+  },
+  {
    "orgao": "Prefeitura de São Miguel dos Milagres",
    "uf": "AL",
    "vagas": "232 vagas até R$ 10.000,00",
@@ -1020,18 +1068,6 @@
    "fim": "2026-12-11",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/fsvc-ba-abre-processo-seletivo-para-diversos-cargos-na-area-da-saude",
-   "desde": "2026-12-04"
-  },
-  {
-   "orgao": "Prefeitura de Ibicoara",
-   "uf": "BA",
-   "vagas": "407 vagas até R$ 3.500,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "09/12/2026",
-   "fim": "2026-12-09",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ibicoara-ba-abre-selecao-com-407-vagas-para-diversos-cargos",
    "desde": "2026-12-04"
   },
   {
@@ -1071,16 +1107,16 @@
    "desde": "2026-11-20"
   },
   {
-   "orgao": "Secretaria Municipal da Saúde de Senador Pompeu",
-   "uf": "CE",
-   "vagas": "Vagas até R$ 13.314,02",
+   "orgao": "Prefeitura de São Mateus do Maranhão",
+   "uf": "MA",
+   "vagas": "314 vagas até R$ 5.130,65",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "09/12/2026",
-   "fim": "2026-12-09",
+   "inscricoes": "Reaberto até 21/12/2026",
+   "fim": "2026-12-21",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-da-saude-de-senador-pompeu-ce-abre-processo-seletivo-para-diversos-cargos",
-   "desde": "2026-12-01"
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas",
+   "desde": "2026-12-10"
   },
   {
    "orgao": "Prefeitura de Santa Luzia",
@@ -1119,18 +1155,6 @@
    "desde": "2026-11-12"
   },
   {
-   "orgao": "Prefeitura de Parari",
-   "uf": "PB",
-   "vagas": "29 vagas até R$ 10.000,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "09/12/2026",
-   "fim": "2026-12-09",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parari-pb-abre-concurso-publico-com-salarios-de-ate-10000",
-   "desde": "2026-11-10"
-  },
-  {
    "orgao": "Prefeitura de Jurema",
    "uf": "PE",
    "vagas": "113 vagas até R$ 8.000,00",
@@ -1141,6 +1165,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos",
    "desde": "2026-12-08"
+  },
+  {
+   "orgao": "Prefeitura de Moreilândia",
+   "uf": "PE",
+   "vagas": "381 vagas até R$ 10.000,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "Reaberto até 28/12/2026",
+   "fim": "2026-12-28",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas",
+   "desde": "2026-12-10"
   },
   {
    "orgao": "Secretaria Municipal de Saúde de Goiana",
@@ -1189,6 +1225,30 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-31-vagas-e-cadastro-reserva-em-concurso-e-selecao",
    "desde": "2026-12-08"
+  },
+  {
+   "orgao": "Prefeitura de Jucurutu",
+   "uf": "RN",
+   "vagas": "144 vagas até R$ 4.867,69",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "Reaberto até 07/01/2027",
+   "fim": "2027-01-07",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867",
+   "desde": "2026-12-10"
+  },
+  {
+   "orgao": "Prefeitura de Jardim do Seridó",
+   "uf": "RN",
+   "vagas": "25 vagas até R$ 10.000,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "28/12/2026",
+   "fim": "2026-12-28",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-abre-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
+   "desde": "2026-12-10"
   }
  ]
 }
