@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 11:44",
+ "atualizado": "13/12/2026 02:56",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -145,6 +145,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
    "desde": "2026-12-05"
+  },
+  {
+   "orgao": "Prefeitura de Paraíso",
+   "uf": "SP",
+   "vagas": "57 vagas até R$ 13.951,68",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "15 a 29/12/2026",
+   "fim": "2026-12-29",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-abre-concurso-com-57-vagas-e-salarios-de-ate-13-9-mil",
+   "desde": "2026-12-13"
   },
   {
    "orgao": "Prefeitura de Pilar do Sul",
@@ -927,18 +939,6 @@
    "desde": "2026-11-13"
   },
   {
-   "orgao": "Prefeitura de Palmitos",
-   "uf": "SC",
-   "vagas": "Vagas até R$ 26.258,84",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "12/12/2026",
-   "fim": "2026-12-12",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmitos-sc-abre-processo-seletivo-com-salarios-de-ate-26258",
-   "desde": "2026-11-23"
-  },
-  {
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "uf": "DF",
    "vagas": "6 vagas até R$ 18.950,52",
@@ -1021,6 +1021,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
    "desde": "2026-12-09"
+  },
+  {
+   "orgao": "Prefeitura de Lucas do Rio Verde",
+   "uf": "MT",
+   "vagas": "Cadastro de reserva até R$ 22.671,56",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "16/12/2026 a 20/01/2027",
+   "fim": "2027-01-20",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lucas-do-rio-verde-mt-abre-concurso-para-diversas-areas",
+   "desde": "2026-12-13"
   },
   {
    "orgao": "Prefeitura de Guiratinga",
@@ -1143,6 +1155,18 @@
    "desde": "2026-11-24"
   },
   {
+   "orgao": "Prefeitura de Tapiramutá",
+   "uf": "BA",
+   "vagas": "534 vagas até R$ 5.443,08",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "14 a 16/12/2026",
+   "fim": "2026-12-16",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapiramuta-ba-abre-selecao-com-534-vagas-e-salarios-de-ate-5443",
+   "desde": "2026-12-13"
+  },
+  {
    "orgao": "Prefeitura de Santana do Acaraú",
    "uf": "CE",
    "vagas": "168 vagas até R$ 5.651,22",
@@ -1189,6 +1213,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-martinopole-ce-abre-selecao-com-49-vagas-e-salarios-de-ate-15000",
    "desde": "2026-12-02"
+  },
+  {
+   "orgao": "Prefeitura de Iracema",
+   "uf": "CE",
+   "vagas": "254 vagas até R$ 11.520,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "13/12/2026",
+   "fim": "2026-12-13",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iracema-ce-abre-selecao-com-254-vagas-e-salarios-de-ate-11520",
+   "desde": "2026-12-13"
   },
   {
    "orgao": "Prefeitura de Quixadá",
