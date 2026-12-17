@@ -1,5 +1,5 @@
 {
- "atualizado": "16/12/2026 02:54",
+ "atualizado": "17/12/2026 02:45",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -56,7 +56,7 @@
    "vagas": "36 vagas até R$ 3.955,18",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "17/12/2026 a 13/01/2027",
+   "inscricoes": "13/01/2027",
    "fim": "2027-01-13",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-penapolis-sp-abre-concurso-publico-com-36-vagas-e-salarios-de-ate-3955",
@@ -267,18 +267,6 @@
    "desde": "2026-11-20"
   },
   {
-   "orgao": "Prefeitura de Inúbia Paulista",
-   "uf": "SP",
-   "vagas": "Vagas até R$ 14.980,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "16/12/2026",
-   "fim": "2026-12-16",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-inubia-paulista-sp-abre-concurso-publico-e-processo-seletivo-para-diversos-cargos",
-   "desde": "2026-11-13"
-  },
-  {
    "orgao": "Prefeitura de Italva",
    "uf": "RJ",
    "vagas": "137 vagas até R$ 12.132,37",
@@ -399,16 +387,16 @@
    "desde": "2026-10-22"
   },
   {
-   "orgao": "Prefeitura de Lagoa Santa",
+   "orgao": "Prefeitura de Recreio",
    "uf": "MG",
-   "vagas": "79 vagas até R$ 8.860,79",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "18/01/2027",
-   "fim": "2027-01-18",
+   "vagas": "4 vagas até R$ 4.006,38",
+   "cargos": "Auxiliar de Serviços Gerais, Enfermeiro, Professor de Libras",
+   "escolaridade": "Fundamental / Superior",
+   "inscricoes": "11 a 15/01/2027",
+   "fim": "2027-01-15",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoa-santa-mg-abre-concurso-publico-com-salarios-de-ate-8860",
-   "desde": "2026-10-22"
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-recreio-mg-abre-processo-seletivo-com-salarios-de-ate-4006",
+   "desde": "2026-12-17"
   },
   {
    "orgao": "Prefeitura de Santa Luzia",
@@ -416,7 +404,7 @@
    "vagas": "454 vagas até R$ 8.628,87",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "17/12/2026 a 15/01/2027",
+   "inscricoes": "15/01/2027",
    "fim": "2027-01-15",
    "destaque": true,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628",
@@ -471,6 +459,18 @@
    "desde": "2026-12-05"
   },
   {
+   "orgao": "Prefeitura de Quartel Geral",
+   "uf": "MG",
+   "vagas": "Cadastro de reserva até R$ 18.766,80",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "21 a 28/12/2026",
+   "fim": "2026-12-28",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quartel-geral-mg-abre-selecao-para-cadastro-reserva-em-50-cargos",
+   "desde": "2026-12-17"
+  },
+  {
    "orgao": "Hospital Municipal Dr. Gil Alves",
    "uf": "MG",
    "vagas": "183 vagas até R$ 7.950,00",
@@ -483,12 +483,24 @@
    "desde": "2026-10-22"
   },
   {
+   "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
+   "uf": "MG",
+   "vagas": "Vagas até R$ 5.808,91",
+   "cargos": "Enfermeiro Supervisor",
+   "escolaridade": "Superior",
+   "inscricoes": "27/12/2026",
+   "fim": "2026-12-27",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-enfermeiro-supervisor",
+   "desde": "2026-12-17"
+  },
+  {
    "orgao": "Prefeitura de São Félix de Minas",
    "uf": "MG",
    "vagas": "Vagas até R$ 3.328,28",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "17 a 23/12/2026",
+   "inscricoes": "23/12/2026",
    "fim": "2026-12-23",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-felix-de-minas-mg-abre-processo-seletivo-para-diversos-cargos-com-salarios-de-ate-3328",
@@ -519,6 +531,18 @@
    "desde": "2026-12-12"
   },
   {
+   "orgao": "Prefeitura de Bandeira do Sul",
+   "uf": "MG",
+   "vagas": "Vagas até R$ 8.244,17",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "18/12/2026",
+   "fim": "2026-12-18",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bandeira-do-sul-mg-abre-processos-seletivos-com-salarios-de-ate-8244",
+   "desde": "2026-12-17"
+  },
+  {
    "orgao": "Prefeitura de Itamarandiba",
    "uf": "MG",
    "vagas": "2 vagas até R$ 3.295,80",
@@ -543,18 +567,6 @@
    "desde": "2026-12-11"
   },
   {
-   "orgao": "Prefeitura de São José da Lapa",
-   "uf": "MG",
-   "vagas": "1 vaga até R$ 6.194,46",
-   "cargos": "Enfermeiro Responsável Técnico",
-   "escolaridade": "Superior",
-   "inscricoes": "16/12/2026",
-   "fim": "2026-12-16",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-lapa-mg-abre-selecao-para-enfermeiro-responsavel-tecnico",
-   "desde": "2026-12-11"
-  },
-  {
    "orgao": "Prefeitura de Santa Teresa",
    "uf": "ES",
    "vagas": "356 vagas até R$ 7.280,00",
@@ -565,6 +577,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
    "desde": "2026-12-04"
+  },
+  {
+   "orgao": "HIFA - Hospital Materno Infantil Francisco de Assis",
+   "uf": "ES",
+   "vagas": "11 vagas até R$ 4.106,09",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "inscricoes": "28/12/2026",
+   "fim": "2026-12-28",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/hospital-materno-infantil-francisco-de-assis-es-abre-11-vagas-para-residencia-multiprofissional",
+   "desde": "2026-12-17"
   },
   {
    "orgao": "Prefeitura de Muqui",
@@ -601,6 +625,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-pinhais-pr-abre-concurso-com-83-vagas-e-cadastro-reserva",
    "desde": "2026-12-12"
+  },
+  {
+   "orgao": "Prefeitura de Jesuítas",
+   "uf": "PR",
+   "vagas": "34 vagas até R$ 15.574,22",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "21/12/2026 a 03/02/2027",
+   "fim": "2027-02-03",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jesuitas-pr-abre-concurso-publico-com-34-vagas-e-salarios-de-ate-15574",
+   "desde": "2026-12-17"
   },
   {
    "orgao": "Prefeitura de Paiçandu",
@@ -735,16 +771,16 @@
    "desde": "2026-11-26"
   },
   {
-   "orgao": "Prefeitura de Arroio do Sal",
-   "uf": "RS",
-   "vagas": "Vagas até R$ 8.689,13",
+   "orgao": "UNESC - Universidade do Extremo Sul Catarinense",
+   "uf": "SC",
+   "vagas": "36 vagas até R$ 4.106,09",
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "16/12/2026",
-   "fim": "2026-12-16",
+   "escolaridade": "Superior",
+   "inscricoes": "04/02/2027",
+   "fim": "2027-02-04",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-sal-rs-abre-selecao-para-cadastro-reserva-em-41-cargos",
-   "desde": "2026-12-11"
+   "link": "https://www.pciconcursos.com.br/noticias/unesc-sc-abre-36-vagas-de-residencia-multiprofissional-com-bolsa-superior-a-4-mil",
+   "desde": "2026-12-17"
   },
   {
    "orgao": "Prefeitura do Município de Riqueza",
@@ -853,6 +889,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-serrada-sc-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-20142",
    "desde": "2026-12-01"
+  },
+  {
+   "orgao": "Prefeitura de Ituporanga",
+   "uf": "SC",
+   "vagas": "Vagas até R$ 22.234,71",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "30/12/2026",
+   "fim": "2026-12-30",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos",
+   "desde": "2026-12-17"
   },
   {
    "orgao": "Prefeitura de Vargem",
@@ -999,18 +1047,6 @@
    "desde": "2026-12-10"
   },
   {
-   "orgao": "Prefeitura do Município de Curitibanos",
-   "uf": "SC",
-   "vagas": "14 vagas até R$ 13.096,78",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "16/12/2026",
-   "fim": "2026-12-16",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curitibanos-sc-abre-concurso-publico-com-salarios-de-ate-13096",
-   "desde": "2026-11-13"
-  },
-  {
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "uf": "DF",
    "vagas": "6 vagas até R$ 18.950,52",
@@ -1093,6 +1129,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva",
    "desde": "2026-12-09"
+  },
+  {
+   "orgao": "Prefeitura de Ponte Branca",
+   "uf": "MT",
+   "vagas": "41 vagas até R$ 5.771,96",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "22/12/2026 a 20/01/2027",
+   "fim": "2027-01-20",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-branca-mt-abre-concurso-com-41-vagas-e-cadastro-reserva",
+   "desde": "2026-12-17"
   },
   {
    "orgao": "Prefeitura de Lucas do Rio Verde",
@@ -1181,7 +1229,7 @@
   {
    "orgao": "Prefeitura de Parintins",
    "uf": "AM",
-   "vagas": "301 vagas",
+   "vagas": "301 vagas até R$ 4.750,00",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "21/12/2026 a 21/01/2027",
@@ -1201,18 +1249,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-branca-do-amapari-ap-abre-concurso-publico-com-salarios-de-ate-6000",
    "desde": "2026-11-10"
-  },
-  {
-   "orgao": "IPAM - Instituto de Previdência e Assistência dos Servidores do Município de Porto Velho",
-   "uf": "RO",
-   "vagas": "71 vagas até R$ 5.000,00",
-   "cargos": "Técnico Autárquico, Analista Autárquico",
-   "escolaridade": "Médio / Superior",
-   "inscricoes": "Prorrogado até 16/12/2026",
-   "fim": "2026-12-16",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/ipam-de-porto-velho-ro-anuncia-concurso-publico-com-71-vagas-para-diversas-areas",
-   "desde": "2026-12-10"
   },
   {
    "orgao": "AgSUS - Agência Brasileira de Apoio à Gestão do SUS",
@@ -1251,16 +1287,16 @@
    "desde": "2026-11-24"
   },
   {
-   "orgao": "Prefeitura de Tapiramutá",
+   "orgao": "CIS Alto Sertão - Consórcio Interfederativo de Saúde do Alto Sertão",
    "uf": "BA",
-   "vagas": "534 vagas até R$ 5.443,08",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "16/12/2026",
-   "fim": "2026-12-16",
+   "vagas": "1 vaga até R$ 3.418,41",
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "inscricoes": "18/12/2026",
+   "fim": "2026-12-18",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapiramuta-ba-abre-selecao-com-534-vagas-e-salarios-de-ate-5443",
-   "desde": "2026-12-13"
+   "link": "https://www.pciconcursos.com.br/noticias/cis-alto-sertao-ba-abre-vaga-e-cadastro-reserva-para-enfermeiro",
+   "desde": "2026-12-17"
   },
   {
    "orgao": "Prefeitura de Santana do Acaraú",
@@ -1321,30 +1357,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis",
    "desde": "2026-12-04"
-  },
-  {
-   "orgao": "Prefeitura de São José de Piranhas",
-   "uf": "PB",
-   "vagas": "36 vagas até R$ 2.200,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "16/12/2026",
-   "fim": "2026-12-16",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-piranhas-pb-abre-selecao-com-36-vagas-na-saude",
-   "desde": "2026-12-16"
-  },
-  {
-   "orgao": "Prefeitura de Baía da Traição",
-   "uf": "PB",
-   "vagas": "117 vagas até R$ 10.000,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "16/12/2026",
-   "fim": "2026-12-16",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baia-da-traicao-pb-abre-concurso-publico-com-vagas-em-diversos-cargos",
-   "desde": "2026-11-10"
   },
   {
    "orgao": "Secretaria Municipal de Saúde de Bonito",
