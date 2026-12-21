@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12/2026 09:05",
+ "atualizado": "21/12/2026 02:30",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -20,7 +20,7 @@
    "vagas": "25 vagas até R$ 5.390,02",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "21/12/2026 a 03/02/2027",
+   "inscricoes": "03/02/2027",
    "fim": "2027-02-03",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/conisca-sp-abre-selecao-publica-com-25-vagas-para-niveis-fundamental-medio-tecnico-e-superior",
@@ -92,7 +92,7 @@
    "vagas": "2 vagas até R$ 3.708,83",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "21/12/2026 a 09/01/2027",
+   "inscricoes": "09/01/2027",
    "fim": "2027-01-09",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santopolis-do-aguapei-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos",
@@ -387,6 +387,18 @@
    "desde": "2026-11-04"
   },
   {
+   "orgao": "Prefeitura de Paraguaçu",
+   "uf": "MG",
+   "vagas": "100 vagas até R$ 20.128,27",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "28/12/2026 a 27/01/2027",
+   "fim": "2027-01-27",
+   "destaque": true,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128",
+   "desde": "2026-10-22"
+  },
+  {
    "orgao": "Prefeitura de Santana dos Montes",
    "uf": "MG",
    "vagas": "43 vagas até R$ 20.418,44",
@@ -409,18 +421,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-rita-de-jacutinga-mg-abre-concurso-publico-com-71-vagas-e-salarios-de-ate-10207",
    "desde": "2026-12-10"
-  },
-  {
-   "orgao": "Prefeitura de Paraguaçu",
-   "uf": "MG",
-   "vagas": "100 vagas até R$ 20.128,27",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "21/12/2026 a 19/01/2027",
-   "fim": "2027-01-19",
-   "destaque": true,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128",
-   "desde": "2026-10-22"
   },
   {
    "orgao": "Prefeitura de Recreio",
@@ -464,7 +464,7 @@
    "vagas": "18 vagas até R$ 2.990,99",
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "21/12/2026 a 14/01/2027",
+   "inscricoes": "14/01/2027",
    "fim": "2027-01-14",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-processo-seletivo-com-18-vagas-imediatas",
@@ -500,7 +500,7 @@
    "vagas": "Cadastro de reserva até R$ 18.766,80",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "21 a 28/12/2026",
+   "inscricoes": "28/12/2026",
    "fim": "2026-12-28",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quartel-geral-mg-abre-selecao-para-cadastro-reserva-em-50-cargos",
@@ -553,18 +553,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-tomas-de-aquino-mg-abre-processo-seletivo-com-19-vagas-temporarias",
    "desde": "2026-12-10"
-  },
-  {
-   "orgao": "Prefeitura de Luisburgo",
-   "uf": "MG",
-   "vagas": "114 vagas até R$ 6.943,99",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "20/12/2026",
-   "fim": "2026-12-20",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luisburgo-mg-abre-processo-seletivo-com-114-vagas-e-salarios-de-ate-6943",
-   "desde": "2026-12-12"
   },
   {
    "orgao": "Prefeitura de Santa Teresa",
@@ -632,7 +620,7 @@
    "vagas": "34 vagas até R$ 15.574,22",
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "21/12/2026 a 03/02/2027",
+   "inscricoes": "03/02/2027",
    "fim": "2027-02-03",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jesuitas-pr-abre-concurso-publico-com-34-vagas-e-salarios-de-ate-15574",
@@ -728,7 +716,7 @@
    "vagas": "1 vaga até R$ 5.884,50",
    "cargos": "Enfermeiro",
    "escolaridade": "Superior",
-   "inscricoes": "21 a 29/12/2026",
+   "inscricoes": "29/12/2026",
    "fim": "2026-12-29",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-abre-processo-seletivo-para-enfermeiro",
@@ -848,7 +836,7 @@
    "vagas": "5 vagas até R$ 23.087,45",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "21/12/2026 a 11/01/2027",
+   "inscricoes": "11/01/2027",
    "fim": "2027-01-11",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/major-vieira-sc-abre-selecao-com-cinco-vagas-e-cadastro-reserva",
@@ -1268,7 +1256,7 @@
    "vagas": "301 vagas até R$ 4.750,00",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "21/12/2026 a 21/01/2027",
+   "inscricoes": "21/01/2027",
    "fim": "2027-01-21",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva",
@@ -1325,7 +1313,7 @@
   {
    "orgao": "Prefeitura de Juazeiro do Norte",
    "uf": "CE",
-   "vagas": "561 vagas até R$ 12.000,00",
+   "vagas": "559 vagas até R$ 12.000,00",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "Prorrogado até 21/12/2026",
