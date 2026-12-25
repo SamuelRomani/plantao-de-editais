@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12/2026 07:14",
+ "atualizado": "25/12/2026 07:23",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -687,6 +687,30 @@
    "desde": "2026-12-23"
   },
   {
+   "orgao": "Prefeitura de Alegre",
+   "uf": "ES",
+   "vagas": "Cadastro reserva até R$ 5.258,82",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "01 a 05/02/2027",
+   "fim": "2027-02-05",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alegre-es-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos",
+   "desde": "2026-12-25"
+  },
+  {
+   "orgao": "Prefeitura de Pinheiros",
+   "uf": "ES",
+   "vagas": "Cadastro reserva até R$ 5.441,85",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Superior",
+   "inscricoes": "11 a 17/01/2027",
+   "fim": "2027-01-17",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinheiros-es-abre-processo-seletivo-para-profissionais-de-todos-os-niveis-de-escolaridade",
+   "desde": "2026-12-25"
+  },
+  {
    "orgao": "Prefeitura de Santa Teresa",
    "uf": "ES",
    "vagas": "356 vagas até R$ 7.280,00",
@@ -867,6 +891,18 @@
    "desde": "2026-12-24"
   },
   {
+   "orgao": "Prefeitura de Santana da Boa Vista",
+   "uf": "RS",
+   "vagas": "3 vagas até R$ 2.526,88",
+   "cargos": "Técnico em Enfermagem, Enfermeiro",
+   "escolaridade": "Técnico / Superior",
+   "inscricoes": "Prorrogado até 04/01/2027",
+   "fim": "2027-01-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-prorroga-inscricoes-para-enfermeiro",
+   "desde": "2026-12-25"
+  },
+  {
    "orgao": "FURG - Universidade Federal do Rio Grande",
    "uf": "RS",
    "vagas": "5 vagas até R$ 5.215,39",
@@ -877,6 +913,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao",
    "desde": "2026-12-09"
+  },
+  {
+   "orgao": "Prefeitura de Ilópolis",
+   "uf": "RS",
+   "vagas": "1 vaga até R$ 4.318,18",
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "inscricoes": "31/12/2026",
+   "fim": "2026-12-31",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ilopolis-rs-abre-processo-seletivo-para-o-cargo-de-enfermeiro",
+   "desde": "2026-12-25"
   },
   {
    "orgao": "Prefeitura de Arroio do Padre",
@@ -1491,160 +1539,16 @@
    "desde": "2026-12-10"
   },
   {
-   "orgao": "Prefeitura de Pedro II",
+   "orgao": "SimPIAUÍ - Seleções Integradas de Municípios do Piauí",
    "uf": "PI",
-   "vagas": "67 vagas até R$ 8.000,00",
+   "vagas": "1883 vagas até R$ 12750,00",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "06 a 30/01/2027",
    "fim": "2027-01-30",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-ii-pi-abre-concurso-com-67-vagas-e-formacao-de-cadastro-reserva",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Nossa Senhora de Nazaré",
-   "uf": "PI",
-   "vagas": "43 vagas até R$ 2.800,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nossa-senhora-de-nazare-pi-abre-concurso-com-43-vagas-e-cadastro-de-reserva",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Miguel Alves",
-   "uf": "PI",
-   "vagas": "117 vagas até R$ 7.770,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-miguel-alves-pi-abre-concurso-publico-com-117-vagas-efetivas",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Marcolândia",
-   "uf": "PI",
-   "vagas": "69 vagas até R$ 5.500,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marcolandia-pi-abre-concurso-com-vencimentos-de-ate-5500",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Luzilândia",
-   "uf": "PI",
-   "vagas": "160 vagas até R$ 8.883,24",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luzilandia-pi-abre-concurso-publico-com-160-vagas-imediatas",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Lagoa do Sítio",
-   "uf": "PI",
-   "vagas": "61 vagas até R$ 9.000,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoa-do-sitio-pi-abre-concurso-publico-com-61-vagas-e-cadastro-de-reserva",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Júlio Borges",
-   "uf": "PI",
-   "vagas": "100 vagas até R$ 5.500,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-julio-borges-pi-abre-concurso-com-100-vagas-e-salarios-de-ate-5500",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Juazeiro do Piauí",
-   "uf": "PI",
-   "vagas": "51 vagas até R$ 3.242,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juazeiro-do-piaui-pi-abre-concurso-com-51-vagas-imediatas-e-cadastro-de-reserva",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de José de Freitas",
-   "uf": "PI",
-   "vagas": "96 vagas até R$ 5.999,54",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jose-de-freitas-pi-abre-concurso-com-96-vagas-imediatas-e-205-de-reserva",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Francinópolis",
-   "uf": "PI",
-   "vagas": "83 vagas até R$ 10.818,84",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francinopolis-pi-abre-concurso-com-83-vagas-e-salarios-de-ate-10818",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Bonfim do Piauí",
-   "uf": "PI",
-   "vagas": "42 vagas até R$ 8.500,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bonfim-do-piaui-pi-abre-concurso-com-42-vagas-e-salarios-de-ate-8500",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Bom Jesus",
-   "uf": "PI",
-   "vagas": "156 vagas até R$ 6.181,92",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-pi-abre-concurso-com-156-vagas-e-salarios-de-ate-6181",
-   "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Baixa Grande do Ribeiro",
-   "uf": "PI",
-   "vagas": "41 vagas até R$ 10.000,00",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Superior",
-   "inscricoes": "06 a 30/01/2027",
-   "fim": "2027-01-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baixa-grande-do-ribeiro-pi-abre-concurso-com-41-vagas-de-nivel-superior",
-   "desde": "2026-12-24"
+   "link": "https://www.pciconcursos.com.br/noticias/simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios",
+   "desde": "2026-12-25"
   },
   {
    "orgao": "Prefeitura de União",
@@ -1705,6 +1609,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867",
    "desde": "2026-12-10"
+  },
+  {
+   "orgao": "Prefeitura de Bento Fernandes",
+   "uf": "RN",
+   "vagas": "208 vagas",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "3 dias úteis da publicação 28 a 30/12/2026",
+   "fim": "2026-12-30",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bento-fernandes-rn-abre-processo-seletivo-com-208-vagas-temporarias",
+   "desde": "2026-12-25"
   },
   {
    "orgao": "Prefeitura de Jardim do Seridó",
