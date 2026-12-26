@@ -1,7 +1,55 @@
 {
- "atualizado": "25/12/2026 07:23",
+ "atualizado": "26/12/2026 06:50",
  "inicio": "2026-10-22",
  "concursos": [
+  {
+   "orgao": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
+   "uf": "Nacional",
+   "vagas": "23 vagas",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "inscricoes": "Prorrogado 11/01/2027",
+   "fim": "2027-01-11",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios",
+   "desde": "2026-12-26"
+  },
+  {
+   "orgao": "Marinha do Brasil - Comando do 4º Distrito Naval",
+   "uf": "Nacional",
+   "vagas": "26 vagas",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "inscricoes": "Prorrogado até 11/01/2027",
+   "fim": "2027-01-11",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
+   "desde": "2026-12-26"
+  },
+  {
+   "orgao": "Marinha do Brasil - Comando do 3º Distrito Naval",
+   "uf": "Nacional",
+   "vagas": "35 vagas",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "inscricoes": "Prorrogado 11/01/2027",
+   "fim": "2027-01-11",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
+   "desde": "2026-12-26"
+  },
+  {
+   "orgao": "Com1ºDN - Comando do 1º Distrito Naval",
+   "uf": "Nacional",
+   "vagas": "181 vagas",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "inscricoes": "Prorrogado até 11/01/2027",
+   "fim": "2027-01-11",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios",
+   "desde": "2026-12-26"
+  },
   {
    "orgao": "Prefeitura da Estância Turística de Itu",
    "uf": "SP",
@@ -1231,7 +1279,7 @@
    "uf": "GO",
    "vagas": "261 vagas até R$ 4.648,64",
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
    "inscricoes": "10/02 a 04/03/2027",
    "fim": "2027-03-04",
    "destaque": false,
@@ -1445,14 +1493,14 @@
   {
    "orgao": "Prefeitura de Santana do Acaraú",
    "uf": "CE",
-   "vagas": "168 vagas até R$ 5.651,22",
+   "vagas": "158 vagas até R$ 5.651,22",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "04/01/2027",
    "fim": "2027-01-04",
    "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-abre-168-vagas-em-concurso-e-selecao-publica",
-   "desde": "2026-12-01"
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-retifica-concurso-e-selecao-publica-com-158-vagas",
+   "desde": "2026-12-26"
   },
   {
    "orgao": "Prefeitura de Sambaíba",
