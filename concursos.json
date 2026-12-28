@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12/2026 22:01",
+ "atualizado": "28/12/2026 08:18",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -58,7 +58,7 @@
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "15/02/2027",
    "fim": "2027-02-15",
-   "destaque": false,
+   "destaque": true,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847",
    "desde": "2026-11-28"
   },
@@ -387,54 +387,6 @@
    "desde": "2026-11-18"
   },
   {
-   "orgao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
-   "uf": "SP",
-   "vagas": "8 vagas até R$ 6.577,10",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu",
-   "desde": "2026-12-16"
-  },
-  {
-   "orgao": "Prefeitura de Flórida Paulista",
-   "uf": "SP",
-   "vagas": "Cadastro reserva até R$ 3.520,86",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas",
-   "desde": "2026-12-10"
-  },
-  {
-   "orgao": "Prefeitura de Flórida Paulista",
-   "uf": "SP",
-   "vagas": "5 vagas até R$ 3.802,53",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-concurso-publico-com-vagas-em-diversos-niveis-de-escolaridade",
-   "desde": "2026-12-15"
-  },
-  {
-   "orgao": "Prefeitura de Ribeirão Corrente",
-   "uf": "SP",
-   "vagas": "Vagas até R$ 5.798,33",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ribeirao-corrente-sp-abre-processo-seletivo-para-diversos-cargos",
-   "desde": "2026-11-20"
-  },
-  {
    "orgao": "Prefeitura de Italva",
    "uf": "RJ",
    "vagas": "137 vagas até R$ 12.132,37",
@@ -548,7 +500,7 @@
    "vagas": "100 vagas até R$ 20.128,27",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "28/12/2026 a 27/01/2027",
+   "inscricoes": "27/01/2027",
    "fim": "2027-01-27",
    "destaque": true,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128",
@@ -711,30 +663,6 @@
    "desde": "2026-10-22"
   },
   {
-   "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
-   "uf": "MG",
-   "vagas": "Vagas até R$ 5.808,91",
-   "cargos": "Enfermeiro Supervisor",
-   "escolaridade": "Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-enfermeiro-supervisor",
-   "desde": "2026-12-17"
-  },
-  {
-   "orgao": "Prefeitura de Luisburgo",
-   "uf": "MG",
-   "vagas": "111 vagas até R$ 5.010,16",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "Reaberto até 27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luisburgo-mg-reabre-processo-seletivo-com-111-vagas-e-salarios-de-ate-5010",
-   "desde": "2026-12-23"
-  },
-  {
    "orgao": "Prefeitura de Alegre",
    "uf": "ES",
    "vagas": "Cadastro reserva até R$ 5.258,82",
@@ -877,18 +805,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/feas-de-curitiba-pr-abre-dois-processos-seletivos-com-31-vagas-e-cadastro-reserva",
    "desde": "2026-12-11"
-  },
-  {
-   "orgao": "Prefeitura de Palmital",
-   "uf": "PR",
-   "vagas": "126 vagas até R$ 22.836,51",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmital-pr-abre-concurso-publico-com-salarios-de-ate-22836",
-   "desde": "2026-11-19"
   },
   {
    "orgao": "Prefeitura de Hulha Negra e Câmara de Vereadores de Hulha Negra",
@@ -1227,30 +1143,6 @@
    "desde": "2026-11-28"
   },
   {
-   "orgao": "Prefeitura de Jacinto Machado",
-   "uf": "SC",
-   "vagas": "39 vagas até R$ 16.707,51",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental Incompleto / Fundamental / Médio Incompleto / Médio / Técnico / Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis",
-   "desde": "2026-12-27"
-  },
-  {
-   "orgao": "SEMSA - Secretaria Municipal de Saúde",
-   "uf": "SC",
-   "vagas": "3 vagas até R$ 22.843,97",
-   "cargos": "Técnico de Enfermagem, Enfermeiro, Médico",
-   "escolaridade": "Técnico / Superior",
-   "inscricoes": "27/12/2026",
-   "fim": "2026-12-27",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-vagas-para-niveis-tecnico-e-superior-na-saude",
-   "desde": "2026-12-03"
-  },
-  {
    "orgao": "Cofen - Conselho Federal de Enfermagem",
    "uf": "DF",
    "vagas": "6 vagas até R$ 18.950,52",
@@ -1412,7 +1304,7 @@
    "vagas": "38 vagas até R$ 16.104,50",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "28/12/2026 a 05/01/2027",
+   "inscricoes": "05/01/2027",
    "fim": "2027-01-05",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-nova-do-norte-mt-abre-processo-seletivo-com-38-vagas-e-cadastro-reserva",
@@ -1652,7 +1544,7 @@
    "vagas": "208 vagas",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "3 dias úteis da publicação 28 a 30/12/2026",
+   "inscricoes": "3 dias úteis da publicação 30/12/2026",
    "fim": "2026-12-30",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bento-fernandes-rn-abre-processo-seletivo-com-208-vagas-temporarias",
