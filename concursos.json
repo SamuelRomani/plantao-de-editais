@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 08:18",
+ "atualizado": "28/12/2026 19:22",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -109,6 +109,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gastao-vidigal-sp-abre-concurso-com-salarios-de-ate-12764",
    "desde": "2026-12-22"
+  },
+  {
+   "orgao": "Funcamp - Hospital da Mulher (CAISM)",
+   "uf": "SP",
+   "vagas": "1 vaga até R$ 6.968,58",
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "inscricoes": "18/01/2027",
+   "fim": "2027-01-18",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-o-cargo-de-enfermeiro-com-salario-de-6968",
+   "desde": "2026-12-28"
   },
   {
    "orgao": "Prefeitura de Franca",
@@ -987,6 +999,18 @@
    "desde": "2026-12-11"
   },
   {
+   "orgao": "Prefeitura de Luiz Alves",
+   "uf": "SC",
+   "vagas": "Cadastro reserva até R$ 6.542,64",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "13/01/2027",
+   "fim": "2027-01-13",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luiz-alves-sc-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva",
+   "desde": "2026-12-28"
+  },
+  {
    "orgao": "Prefeitura de Iomerê",
    "uf": "SC",
    "vagas": "6 vagas até R$ 34.749,90",
@@ -1285,6 +1309,30 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas",
    "desde": "2026-12-05"
+  },
+  {
+   "orgao": "Prefeitura de Araguaiana",
+   "uf": "MT",
+   "vagas": "Cadastro reserva até R$ 4.980,73",
+   "cargos": "Técnico de Enfermagem, Professor, Enfermeiro",
+   "escolaridade": "Técnico / Superior",
+   "inscricoes": "29/12/2026 a 18/01/2027",
+   "fim": "2027-01-18",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araguaiana-mt-abre-processo-seletivo-com-salarios-de-ate-4980",
+   "desde": "2026-12-28"
+  },
+  {
+   "orgao": "Prefeitura de Nova Marilândia",
+   "uf": "MT",
+   "vagas": "6 vagas até R$ 7.074,42",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Alfabetizado / Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "17/01/2027",
+   "fim": "2027-01-17",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-marilandia-mt-abre-selecao-com-salarios-de-ate-7074",
+   "desde": "2026-12-28"
   },
   {
    "orgao": "Prefeitura de Itiquira",
