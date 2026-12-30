@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 03:59",
+ "atualizado": "30/12/2026 03:12",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -97,6 +97,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/conisca-sp-abre-selecao-publica-com-25-vagas-para-niveis-fundamental-medio-tecnico-e-superior",
    "desde": "2026-12-16"
+  },
+  {
+   "orgao": "Prefeitura de Luiziânia",
+   "uf": "SP",
+   "vagas": "12 vagas até R$ 14.798,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "06 a 19/01/2027",
+   "fim": "2027-01-19",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luiziania-sp-abre-concurso-e-processo-seletivo-com-12-vagas-e-salarios-de-ate-14798",
+   "desde": "2026-12-30"
   },
   {
    "orgao": "Prefeitura de Gastão Vidigal",
@@ -363,37 +375,13 @@
    "desde": "2026-11-28"
   },
   {
-   "orgao": "Prefeitura de São João das Duas Pontes",
-   "uf": "SP",
-   "vagas": "2 vagas até R$ 3.847,97",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "inscricoes": "Reaberto até 29/12/2026",
-   "fim": "2026-12-29",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-das-duas-pontes-sp-anuncia-selecao-para-professores-enfermeiro-e-auxiliar-de-saude-bucal",
-   "desde": "2026-12-22"
-  },
-  {
-   "orgao": "Prefeitura de Paraíso",
-   "uf": "SP",
-   "vagas": "53 vagas até R$ 13.951,68",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "29/12/2026",
-   "fim": "2026-12-29",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-13-9-mil",
-   "desde": "2026-12-24"
-  },
-  {
    "orgao": "Prefeitura de Italva",
    "uf": "RJ",
    "vagas": "137 vagas até R$ 12.132,37",
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "Prorrogado até 29/12/2026",
-   "fim": "2026-12-29",
+   "inscricoes": "Prorrogado até 07/01/2027",
+   "fim": "2027-01-07",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
    "desde": "2026-12-05"
@@ -675,6 +663,18 @@
    "desde": "2026-12-04"
   },
   {
+   "orgao": "HIFA - Hospital Materno Infantil Francisco de Assis",
+   "uf": "ES",
+   "vagas": "11 vagas até R$ 4.106,09",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "inscricoes": "Prorrogado até 05/01/2027",
+   "fim": "2027-01-05",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/hospital-materno-infantil-francisco-de-assis-es-prorroga-selecao-com-11-vagas-para-residencia-multiprofissional",
+   "desde": "2026-12-30"
+  },
+  {
    "orgao": "Prefeitura de São José dos Pinhais",
    "uf": "PR",
    "vagas": "83 vagas até R$ 11.666,28",
@@ -685,6 +685,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-pinhais-pr-abre-concurso-com-83-vagas-e-cadastro-reserva",
    "desde": "2026-12-12"
+  },
+  {
+   "orgao": "Prefeitura de Cafelândia",
+   "uf": "PR",
+   "vagas": "166 vagas + CR até R$ 26.563,08",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Alfabetizado / Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "07/01 a 04/02/2027",
+   "fim": "2027-02-04",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+   "desde": "2026-12-30"
   },
   {
    "orgao": "Prefeitura de Jesuítas",
@@ -704,11 +716,23 @@
    "vagas": "69 vagas até R$ 14.000,00",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "30/12/2026 a 01/02/2027",
+   "inscricoes": "01/02/2027",
    "fim": "2027-02-01",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-kalore-pr-abre-concurso-com-69-vagas-e-salarios-de-ate-14-mil",
    "desde": "2026-12-24"
+  },
+  {
+   "orgao": "Prefeitura de Formosa do Oeste",
+   "uf": "PR",
+   "vagas": "23 vagas até R$ 15.484,61",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "31/01/2027",
+   "fim": "2027-01-31",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "desde": "2026-12-30"
   },
   {
    "orgao": "Prefeitura de Cascavel",
@@ -721,6 +745,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cascavel-pr-abre-concurso-publico-com-salarios-de-ate-27-6-mil",
    "desde": "2026-12-23"
+  },
+  {
+   "orgao": "Prefeitura de Mandaguaçu",
+   "uf": "PR",
+   "vagas": "49 vagas até R$ 9.354,62",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
+   "inscricoes": "27/01/2027",
+   "fim": "2027-01-27",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade",
+   "desde": "2026-12-30"
   },
   {
    "orgao": "Prefeitura de Cândido de Abreu",
@@ -781,6 +817,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil",
    "desde": "2026-12-23"
+  },
+  {
+   "orgao": "Prefeitura de Alecrim",
+   "uf": "RS",
+   "vagas": "3 vagas até R$ 5.534,04",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Técnico / Superior",
+   "inscricoes": "26/01/2027",
+   "fim": "2027-01-26",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alecrim-rs-abre-concurso-publico-com-salarios-de-ate-5534",
+   "desde": "2026-12-30"
   },
   {
    "orgao": "Prefeitura de Capão Bonito do Sul",
@@ -853,42 +901,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ilopolis-rs-abre-processo-seletivo-para-o-cargo-de-enfermeiro",
    "desde": "2026-12-25"
-  },
-  {
-   "orgao": "Prefeitura de Arroio do Padre",
-   "uf": "RS",
-   "vagas": "1 vaga até R$ 5.884,50",
-   "cargos": "Enfermeiro",
-   "escolaridade": "Superior",
-   "inscricoes": "29/12/2026",
-   "fim": "2026-12-29",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-abre-processo-seletivo-para-enfermeiro",
-   "desde": "2026-12-19"
-  },
-  {
-   "orgao": "FMS-SL - Fundação Municipal de Saúde de São Leopoldo",
-   "uf": "RS",
-   "vagas": "23 vagas até R$ 19.574,72",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "29/12/2026",
-   "fim": "2026-12-29",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/fms-de-sao-leopoldo-rs-abre-selecao-com-23-vagas-e-salarios-de-ate-19574",
-   "desde": "2026-11-28"
-  },
-  {
-   "orgao": "Prefeitura de Piratini",
-   "uf": "RS",
-   "vagas": "115 vagas até R$ 7.462,95",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "Reaberto até 29/12/2026",
-   "fim": "2026-12-29",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piratini-rs-abre-concurso-publico-com-remuneracoes-de-ate-7462",
-   "desde": "2026-12-01"
   },
   {
    "orgao": "UNESC - Universidade do Extremo Sul Catarinense",
@@ -1191,6 +1203,18 @@
    "desde": "2026-12-19"
   },
   {
+   "orgao": "Prefeitura de Terenos",
+   "uf": "MS",
+   "vagas": "Vagas até R$ 5.142,58",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "inscricoes": "04 a 08/01/2027",
+   "fim": "2027-01-08",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos",
+   "desde": "2026-12-30"
+  },
+  {
    "orgao": "SEMS - Secretaria Municipal de Saúde",
    "uf": "MS",
    "vagas": "9 vagas até R$ 4.106,09",
@@ -1328,7 +1352,7 @@
    "vagas": "12 vagas até R$ 17.348,37",
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
-   "inscricoes": "30/12/2026 a 08/01/2027",
+   "inscricoes": "08/01/2027",
    "fim": "2027-01-08",
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/agsus-rr-abre-selecao-para-o-projeto-saude-nas-fronteiras-com-salarios-de-ate-17-mil",
