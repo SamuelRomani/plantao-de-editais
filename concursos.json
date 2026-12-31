@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 03:12",
+ "atualizado": "31/12/2026 03:11",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -430,7 +430,7 @@
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "10/02 a 11/03/2027",
    "fim": "2027-03-11",
-   "destaque": false,
+   "destaque": true,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-extrema-mg-abre-concurso-publico-com-474-vagas-e-salarios-de-ate-32-mil",
    "desde": "2026-12-10"
   },
@@ -591,6 +591,18 @@
    "desde": "2026-10-22"
   },
   {
+   "orgao": "Prefeitura de Além Paraíba",
+   "uf": "MG",
+   "vagas": "356 vagas até R$ 5.563,81",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "05/01/2027",
+   "fim": "2027-01-05",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alem-paraiba-mg-abre-356-vagas-em-processos-seletivos",
+   "desde": "2026-12-31"
+  },
+  {
    "orgao": "Prefeitura de Ibiá",
    "uf": "MG",
    "vagas": "395 vagas até R$ 23.857,72",
@@ -613,18 +625,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/cisalp-mg-abre-processo-seletivo-com-3-vagas-em-pirajuba",
    "desde": "2026-12-24"
-  },
-  {
-   "orgao": "Prefeitura de Antônio Prado de Minas",
-   "uf": "MG",
-   "vagas": "32 vagas até R$ 3.576,46",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "Prorrogado até 30/12/2026",
-   "fim": "2026-12-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-prado-de-minas-mg-prorroga-inscricoes-de-concurso-publico-e-exclui-cargo",
-   "desde": "2026-12-05"
   },
   {
    "orgao": "Prefeitura de Alegre",
@@ -658,7 +658,7 @@
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "14/01/2027",
    "fim": "2027-01-14",
-   "destaque": false,
+   "destaque": true,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
    "desde": "2026-12-04"
   },
@@ -757,6 +757,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade",
    "desde": "2026-12-30"
+  },
+  {
+   "orgao": "Prefeitura de Icaraíma",
+   "uf": "PR",
+   "vagas": "4 vagas até R$ 4.937,13",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "inscricoes": "06 a 22/01/2027",
+   "fim": "2027-01-22",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-icaraima-pr-abre-processo-seletivo-com-salarios-de-ate-4937",
+   "desde": "2026-12-31"
   },
   {
    "orgao": "Prefeitura de Cândido de Abreu",
@@ -1407,6 +1419,30 @@
    "desde": "2026-12-24"
   },
   {
+   "orgao": "Prefeitura de Pentecoste",
+   "uf": "CE",
+   "vagas": "273 vagas até R$ 5.140,36",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "05 a 06/01/2027",
+   "fim": "2027-01-06",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pentecoste-ce-abre-processo-seletivo-com-273-vagas-temporarias",
+   "desde": "2026-12-31"
+  },
+  {
+   "orgao": "Prefeitura de Cedro",
+   "uf": "CE",
+   "vagas": "1 vaga + 2 vagas de CR até R$ 4.895,65",
+   "cargos": "Enfermeiro",
+   "escolaridade": "Superior",
+   "inscricoes": "04 a 06/01/2027",
+   "fim": "2027-01-06",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cedro-ce-abre-selecao-para-cargo-de-enfermeiro",
+   "desde": "2026-12-31"
+  },
+  {
    "orgao": "Prefeitura de Santana do Acaraú",
    "uf": "CE",
    "vagas": "158 vagas até R$ 5.651,22",
@@ -1561,18 +1597,6 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867",
    "desde": "2026-12-10"
-  },
-  {
-   "orgao": "Prefeitura de Bento Fernandes",
-   "uf": "RN",
-   "vagas": "208 vagas",
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "inscricoes": "3 dias úteis da publicação 30/12/2026",
-   "fim": "2026-12-30",
-   "destaque": false,
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bento-fernandes-rn-abre-processo-seletivo-com-208-vagas-temporarias",
-   "desde": "2026-12-25"
   }
  ]
 }
