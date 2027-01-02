@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01/2027 03:45",
+ "atualizado": "02/01/2027 03:01",
  "inicio": "2026-10-22",
  "concursos": [
   {
@@ -857,7 +857,7 @@
   {
    "orgao": "Prefeitura de Capão Bonito do Sul",
    "uf": "RS",
-   "vagas": "28 vagas até R$ 7.013,27",
+   "vagas": "28 vagas até R$ 8.177,09",
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "inscricoes": "21/01/2027",
@@ -1369,6 +1369,18 @@
    "destaque": false,
    "link": "https://www.pciconcursos.com.br/noticias/agsus-rr-abre-selecao-para-o-projeto-saude-nas-fronteiras-com-salarios-de-ate-17-mil",
    "desde": "2026-12-15"
+  },
+  {
+   "orgao": "Prefeitura de São Miguel dos Milagres",
+   "uf": "AL",
+   "vagas": "231 vagas até R$ 10.000,00",
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "inscricoes": "Reaberto até 14/01/2027",
+   "fim": "2027-01-14",
+   "destaque": false,
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-reabre-inscricoes-de-concurso-publico",
+   "desde": "2027-01-02"
   },
   {
    "orgao": "Prefeitura de Canapi",
